@@ -1,0 +1,442 @@
+html, body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+ 
+}
+
+.hii{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.redImg{
+    width: 13%;
+    height: 80px;
+    object-fit: cover;
+    
+}
+.BUTTON{
+  margin-left: 32%;
+  
+ 
+}
+.Firstbtn{
+     background-color: rgba(0, 0, 0, 0.1);
+   border: 1px solid white;
+   border-radius: 4px;
+   color: #FFFFFF;
+   font-size: 10px;
+   padding: 7px 12px;
+   word-spacing: 5px;
+   margin-right: 10px;
+ 
+}
+.Secondbtn{
+    background-color: red;
+    border: none;
+    border-radius: 2px;
+    color: #FFFFFF;
+    padding:6px 19px ;
+ 
+}
+
+
+
+
+
+
+
+
+.info{
+    text-align: center;
+     color: #FFFFFF;
+   
+}
+.line {
+  display: block;
+ font-family: sans-serif;
+ font-size:56px;
+ line-height: 0.8;
+ margin: 0px 0px 24px;
+ width: 103.5%;
+ 
+ 
+
+ 
+}
+.text{
+    margin-top: 9.5%;
+    margin-left: -65px;
+    
+    
+}
+.p{
+    
+    font-family: sans-serif;
+    
+}
+.p1{
+    color: #FFFFFF;
+    font-size: 20px;
+    margin: 0px 0px 32px;
+
+}
+.p2{
+    line-height: 0.8;
+    font-size: 16px;
+    padding-left: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.inputFeild{
+   
+    margin-left: 31.9%;
+    width: 20%;
+    background-color: rgba(0, 0, 0, 0.4);
+  
+    border-radius: 5px ;
+    border:1.5px solid white ;
+   padding: 15px 30px 15px 12px;
+  align-items: center;
+   
+
+}
+.GSbtn{
+    background-color: red;
+    border: none;
+    color: white;
+    padding: 15px 18px 15px 18px;
+     border-radius: 5px ;
+     margin-left: 3px;
+    
+}
+
+
+#BackgroundImage {
+  background-image: url("./img/BackgroundNjpg.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 80vh;
+  
+}
+
+/* 🔴 Overlay for dark effect */
+#BackgroundImage .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7); /* 60% black overlay */
+  z-index: 0;
+}
+
+/* 🔴 Ensure content is on top of overlay */
+#BackgroundImage .content {
+  position: relative;
+  z-index: 1;
+  color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#MAIN{
+    background-color: black;
+ 
+  padding-top: 8%;
+  display: flex;
+
+  
+}
+
+#ONE ,#TWO,#THREE ,#FOUR,#FIVE{
+  position: relative;
+  display: inline-block;
+
+}
+
+#ONE img,#TWO img,#THREE img,#FOUR img,#FIVE img {
+  width: 200px; /* adjust as needed */
+  border-radius: 12px;
+  margin-left: 25px; 
+  
+}
+
+#ONE h1,#TWO h1,#THREE h1 ,#FOUR h1,#FIVE h1 {
+  position: absolute;
+  bottom: 30px;
+  left: 10px;
+  font-size: 80px;
+  font-weight: 900;
+  color: black;
+  -webkit-text-stroke: 3px white; /* white outline */
+  line-height: 1;
+  margin: 0;
+  font-family: sans-serif;
+  z-index: 1;
+ 
+  
+}
+
+.arrow{
+  
+    color: #FFFFFF;
+    background-color: rgb(37, 31, 31);
+    border: none;
+   
+   
+    
+   
+  
+ 
+
+ 
+
+
+
+
+
+}
+
+
+
+
+
+
+#Totalboxs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* Allows wrapping if screen is small */
+  gap: 20px;
+  padding: 20px 20px 20px 90px;
+  background-color: black;
+ 
+  padding: 24px 16px 128px;
+  margin: -16px 0px 0px;
+
+  
+   
+}
+
+.box {
+  background-color: #141414;
+  color: white;
+  height: 190px;
+  width: 17%;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  background: linear-gradient(to right, #1C1B37, #1E172B, #39172d);
+
+}
+
+#TV ,.Down-arrow{
+  height: 60px;
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+}
+.Scope,.cuide{
+  width: 90px;
+  height: 60px;
+  object-fit: cover;
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+}
+.box h1 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.box p {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.Enjoy{
+    font-size: 24px;
+    font-family: sans-serif;
+}
+.Watch{
+    font-size: 16px;
+    font-family: sans-serif;
+    color: #FFFFFFB3;
+    padding-bottom:100px ;
+}
+#More{
+    background-color: black;
+    color: white;
+    padding-left: 9.5%;
+    padding-top: 60px;
+    padding-bottom: 20px;
+    font-size: 35px;
+    font-family: sans-serif;
+
+
+
+    
+}
+#MR{
+    margin: 0;
+   
+}
+#BP{
+    margin-bottom: 0;
+}
+
+
+
+
+
+.noor{
+ 
+  
+  color: #FFFFFF;
+  background-color:black;
+  font-family: sans-serif;
+ 
+ 
+
+}
+
+.nase{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+   margin-top: 10px;
+   padding: 20px;
+    font-size: 24px;
+    font-family: sans-serif;
+    color: #FFFFFF;
+    background-color: #2D2D2D;
+    margin-left: 10%;
+    margin-right: 10%;
+    
+  
+
+}
+.noor h1{
+  margin-left: 10%;
+  margin-top: 0;
+}
+
+#emailSection{
+  
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding-top: 2.5%; 
+}
+
+#Email {
+    background-color: #0F0F0F;
+   box-sizing: border-box;
+    color: whitesmoke;
+  border: 1px solid white; 
+  border-radius: 5px;
+
+padding: 24px 16px 8px 12px ;
+width: 35%;
+margin-right: 2%;
+font-size: 15px;
+height: 48px;        
+  line-height: 0.5;
+}
+
+
+    
+
+ 
+
+
+#emailMessage{
+    font-size: 16px;
+    font-family: sans-serif;
+    color: #FFFFFF;
+    width: 99.0000%;
+
+}
+
+#get-Started-Btn {
+  background-color: red;
+  color: white;
+ padding: 15px 16px 8px 12px ;
+  border: none;
+  border-radius: 5px;
+  font-size: 25px;
+  width: 13%;
+  margin-left: -12px;
+  
+ 
+  
+}
+.phone-number {
+  margin-left: 9.5%;
+  margin-top: 5%;
+  color: white;
+  
+}
+.phone-number a{
+  
+  color: #B3B3B3;
+}
+.All-link-boxs{
+  display: flex;
+  justify-content: space-around;
+  
+}
+.link{
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  color: #B3B3B3;
+  line-height: 30px;
+  margin-left: 3%;
+  font-family: sans-serif;
+ 
+  
+}
+
+.link a{
+  color: white;
+  
+}
+footer{
+  background-color :black;
+}
+.infomation{
+  color: white;
+  padding-top: 5%;
+  padding-bottom: 20%;
+  margin-left: 10%;
+  font-family: sans-serif;
+}
